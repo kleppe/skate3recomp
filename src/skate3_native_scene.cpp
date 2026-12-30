@@ -917,6 +917,12 @@ REXCVAR_DEFINE_BOOL(skate3_native_render_scene_2d_wide_fills, true, "Skate 3",
                     "= keep them in the centered 16:9 band like the rest of the "
                     "2D/HUD, which leaves the live world visible at the sides.")
     .lifecycle(rex::cvar::Lifecycle::kHotReload);
+REXCVAR_DEFINE_BOOL(skate3_ultrawide_hud_edges, false, "Skate 3",
+                    "Ultrawide: during gameplay, move HUD elements that sit at the left "
+                    "or right of the 16:9 area out to the screen edges. Off = the whole "
+                    "HUD stays in the centered 16:9 area. Menus, popups, videos and "
+                    "centered elements never move. Native renderer only.")
+    .lifecycle(rex::cvar::Lifecycle::kHotReload);
 REXCVAR_DEFINE_DOUBLE(skate3_native_render_scene_2d_sharp, 0.0, "Skate 3",
                       "Sharp-magnification amount for the 2D/HUD overlay (0 = plain "
                       "bilinear, up to 2). Much of the APT (Flash) HUD samples "
